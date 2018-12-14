@@ -18,13 +18,13 @@ An evaluation class.
 
   The functions for transforming an evaluation into its various forms can be either method calls or just pre-compute them in the init function. They're so cheap, just do whatever is simpler.
 
-#### Decision points
+#### Consider
 
   - Does the evaluation class also _create_ the evaluation on initialization? Or does it accept pre-computed data that it stores?
 
      Probably the former would be more elegant. Creating an engine evaluation is always the same operation so there's no need to reinvent this wheel. Pass in a position, a played move, and an engine, and the thing will do the work on instantiation.
 
-Objects that could be encapsulated:
+#### Objects that could be encapsulated
 ```python
 def eval_numeric(info_handler)
 def eval_human(white_to_move, info_handler)
@@ -41,7 +41,7 @@ A judgment class.
   
   Probably combines and synthesizes a bestmove evaluation and playedmove evaluation.
 
-Objects that could be encapsulated:
+#### Objects that could be encapsulated
 ```python
 def judge_move()
 def get_nags(judgment)
