@@ -10,8 +10,8 @@ Wherever the engine goes, the info_handler follows.
 ***
 
 ### Problem
-1. The functions for manipulating the representation of an evaluation are computationally cheap but litter all over the place, and it's hard to follow which one is needed in a particular context.
-1. We're passing lots of arguments around just so we can make sure we always have the information we need to do this work.
+1. The functions for manipulating the representation of an evaluation are computationally cheap but litter all over the place, and it's hard to follow which representation is needed in a particular context.
+1. We're passing lots of arguments around just so we can make sure we always have the information we need to do this representation work.
 
 ### Solution
 An evaluation class. 
