@@ -3,11 +3,10 @@ Thoughts on how this should be refactored or rewritten follow.
 ***
 
 ### Problem
-Wherever the engine goes, the info_handler follows.
+Wherever the `engine` goes, the `info_handler` follows. We literally never need the engine without the info_handler too.
 
 #### Solution
-A superclass that combines the two. We literally never need the engine when we don't also need access to the info_handler.
-
+A child class to `engine` that auto-initializes an info_handler and then passes on other method calls to the parent (maybe using `super()`[[1]], maybe otherwise). 
 
 ***
 
