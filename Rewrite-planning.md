@@ -64,6 +64,7 @@ TBD
 - A new class comes to mind here too, but it's not as obvious that it's really necessary. There's not much state and not much analysis / transformation being done. Maybe they don't have to be bound up like that.
 - A functional programming approach might fit here. 
 - Or just pack the sub-functions into the classification function since they're not used anywhere else.
+
 ***
 
 ### Problem
@@ -75,6 +76,8 @@ Use the new `reversed()` iterator in python-chess 0.24
 #### Comments
 - Combine that with `itertools.takewhile(predicate, iterable)` to do something like "iterate in reverse until we reach the root node / the classified node".
 - Honestly there's lots to consider in itertools. `itertools.filterfalse()` could be a better way to give us easy access to only those nodes requiring an annotation.
+
+***
 
 ### Problem
 The way we are calculating ACPL is smelly.
