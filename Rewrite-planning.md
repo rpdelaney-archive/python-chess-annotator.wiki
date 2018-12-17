@@ -1,4 +1,4 @@
-Disorganized thoughts on how this should be refactored or rewritten follow.
+Thoughts on how this should be refactored or rewritten follow.
 
 ***
 
