@@ -70,4 +70,12 @@ Use the new `reversed()` iterator in python-chess 0.24
 #### Comments
 - Combine that with `itertools.takewhile(predicate, iterable)` to do something like "iterate in reverse until we reach the root node / the classified node".
 - Honestly there's lots to consider in itertools. `itertools.filterfalse()` could be a better way to give us easy access to only those nodes requiring an annotation.
+
+### Problem
+The way we are calculating ACPL is smelly.
+
+#### Solution
+TBD
+
+#### Comments
 - Does `functools.reduce()` have applicability for calculating ACPL?
