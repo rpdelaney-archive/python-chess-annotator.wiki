@@ -36,6 +36,7 @@ def winning_chances(centipawns)
 ***
 
 ### Problem
+Everything I said about evaluations, but applied to judgments.
 
 #### Solution
 A judgment class.
